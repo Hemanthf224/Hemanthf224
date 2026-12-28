@@ -375,91 +375,86 @@
 <rect x="714" y="56" width="12" height="12" class="block-empty" rx="2" ry="2"/>
 <rect x="714" y="70" width="12" height="12" class="block-empty" rx="2" ry="2"/>
 <rect x="714" y="84" width="12" height="12" class="block-empty" rx="2" ry="2"/>
+<rect x="728" y="0" width="12" height="12" class="block-empty" rx="2" ry="2"/>
+<rect x="728" y="14" width="12" height="12" class="block-empty" rx="2" ry="2"/>
+<rect x="728" y="28" width="12" height="12" class="block-empty" rx="2" ry="2"/>
+<rect x="728" y="42" width="12" height="12" class="block-empty" rx="2" ry="2"/>
+<rect x="728" y="56" width="12" height="12" class="block-empty" rx="2" ry="2"/>
+<rect x="728" y="70" width="12" height="12" class="block-empty" rx="2" ry="2"/>
+<rect x="728" y="84" width="12" height="12" class="block-empty" rx="2" ry="2"/>
 
         
         <!-- Animations -->
         
     <rect x="70" y="0" width="12" height="12" class="block-fill-4" rx="2" ry="2">
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.00;0.95;1" dur="5.7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.00;0.95;1" dur="5s" repeatCount="indefinite"/>
     </rect>
     
     <rect x="70" y="14" width="12" height="12" class="block-fill-2" rx="2" ry="2">
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.95;1" dur="5.7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.06;0.95;1" dur="5s" repeatCount="indefinite"/>
     </rect>
     
     <rect x="70" y="70" width="12" height="12" class="block-fill-1" rx="2" ry="2">
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.11;0.95;1" dur="5.7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.95;1" dur="5s" repeatCount="indefinite"/>
     </rect>
     
     <rect x="70" y="84" width="12" height="12" class="block-fill-1" rx="2" ry="2">
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.16;0.95;1" dur="5.7s" repeatCount="indefinite"/>
-    </rect>
-    
-    <rect x="98" y="42" width="12" height="12" class="block-fill-1" rx="2" ry="2">
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.21;0.95;1" dur="5.7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.19;0.95;1" dur="5s" repeatCount="indefinite"/>
     </rect>
     
     <rect x="168" y="56" width="12" height="12" class="block-fill-4" rx="2" ry="2">
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.26;0.95;1" dur="5.7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.25;0.95;1" dur="5s" repeatCount="indefinite"/>
     </rect>
     
     <rect x="182" y="56" width="12" height="12" class="block-fill-1" rx="2" ry="2">
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.32;0.95;1" dur="5.7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.31;0.95;1" dur="5s" repeatCount="indefinite"/>
     </rect>
     
     <rect x="182" y="84" width="12" height="12" class="block-fill-4" rx="2" ry="2">
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.37;0.95;1" dur="5.7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.38;0.95;1" dur="5s" repeatCount="indefinite"/>
     </rect>
     
-    <rect x="280" y="0" width="12" height="12" class="block-fill-4" rx="2" ry="2">
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.42;0.95;1" dur="5.7s" repeatCount="indefinite"/>
+    <rect x="280" y="14" width="12" height="12" class="block-fill-4" rx="2" ry="2">
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.44;0.95;1" dur="5s" repeatCount="indefinite"/>
     </rect>
     
-    <rect x="280" y="56" width="12" height="12" class="block-fill-1" rx="2" ry="2">
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.47;0.95;1" dur="5.7s" repeatCount="indefinite"/>
+    <rect x="280" y="70" width="12" height="12" class="block-fill-1" rx="2" ry="2">
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.50;0.95;1" dur="5s" repeatCount="indefinite"/>
     </rect>
     
-    <rect x="378" y="42" width="12" height="12" class="block-fill-3" rx="2" ry="2">
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.53;0.95;1" dur="5.7s" repeatCount="indefinite"/>
+    <rect x="378" y="56" width="12" height="12" class="block-fill-3" rx="2" ry="2">
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.56;0.95;1" dur="5s" repeatCount="indefinite"/>
     </rect>
     
-    <rect x="406" y="70" width="12" height="12" class="block-fill-3" rx="2" ry="2">
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.58;0.95;1" dur="5.7s" repeatCount="indefinite"/>
+    <rect x="490" y="0" width="12" height="12" class="block-fill-4" rx="2" ry="2">
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.62;0.95;1" dur="5s" repeatCount="indefinite"/>
     </rect>
     
-    <rect x="476" y="84" width="12" height="12" class="block-fill-4" rx="2" ry="2">
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.63;0.95;1" dur="5.7s" repeatCount="indefinite"/>
+    <rect x="686" y="84" width="12" height="12" class="block-fill-1" rx="2" ry="2">
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.69;0.95;1" dur="5s" repeatCount="indefinite"/>
     </rect>
     
-    <rect x="686" y="70" width="12" height="12" class="block-fill-1" rx="2" ry="2">
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.68;0.95;1" dur="5.7s" repeatCount="indefinite"/>
+    <rect x="728" y="42" width="12" height="12" class="block-fill-1" rx="2" ry="2">
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.75;0.95;1" dur="5s" repeatCount="indefinite"/>
     </rect>
     
-    <rect x="728" y="0" width="12" height="12" class="block-fill-4" rx="2" ry="2">
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.74;0.95;1" dur="5.7s" repeatCount="indefinite"/>
+    <rect x="728" y="56" width="12" height="12" class="block-fill-2" rx="2" ry="2">
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.81;0.95;1" dur="5s" repeatCount="indefinite"/>
     </rect>
     
-    <rect x="728" y="28" width="12" height="12" class="block-fill-1" rx="2" ry="2">
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.79;0.95;1" dur="5.7s" repeatCount="indefinite"/>
+    <rect x="728" y="70" width="12" height="12" class="block-fill-3" rx="2" ry="2">
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.88;0.95;1" dur="5s" repeatCount="indefinite"/>
     </rect>
     
-    <rect x="728" y="42" width="12" height="12" class="block-fill-2" rx="2" ry="2">
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.84;0.95;1" dur="5.7s" repeatCount="indefinite"/>
-    </rect>
-    
-    <rect x="728" y="56" width="12" height="12" class="block-fill-3" rx="2" ry="2">
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.89;0.95;1" dur="5.7s" repeatCount="indefinite"/>
-    </rect>
-    
-    <rect x="728" y="70" width="12" height="12" class="block-fill-4" rx="2" ry="2">
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.95;0.95;1" dur="5.7s" repeatCount="indefinite"/>
+    <rect x="728" y="84" width="12" height="12" class="block-fill-4" rx="2" ry="2">
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.94;0.95;1" dur="5s" repeatCount="indefinite"/>
     </rect>
     
         
         <!-- Builder Character -->
         <rect x="0" y="0" class="builder" rx="2" ry="2">
-            <animate attributeName="x" values="70;70;70;70;98;168;182;182;280;280;378;406;476;686;728;728;728;728;728;70" dur="5.7s" repeatCount="indefinite" calcMode="discrete"/>
-            <animate attributeName="y" values="0;14;70;84;42;56;56;84;0;56;42;70;84;70;0;28;42;56;70;0" dur="5.7s" repeatCount="indefinite" calcMode="discrete"/>
+            <animate attributeName="x" values="70;70;70;70;168;182;182;280;280;378;490;686;728;728;728;728;70" dur="5s" repeatCount="indefinite" calcMode="discrete"/>
+            <animate attributeName="y" values="0;14;70;84;56;56;84;14;70;56;0;84;42;56;70;84;0" dur="5s" repeatCount="indefinite" calcMode="discrete"/>
         </rect>
     </g>
 </svg>
