@@ -442,19 +442,19 @@
         <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.72;0.95;1" dur="5.3999999999999995s" repeatCount="indefinite"/>
     </rect>
     
-    <rect x="742" y="0" width="12" height="12" class="block-fill-1" rx="2" ry="2">
+    <rect x="742" y="14" width="12" height="12" class="block-fill-1" rx="2" ry="2">
         <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.78;0.95;1" dur="5.3999999999999995s" repeatCount="indefinite"/>
     </rect>
     
-    <rect x="742" y="14" width="12" height="12" class="block-fill-2" rx="2" ry="2">
+    <rect x="742" y="28" width="12" height="12" class="block-fill-2" rx="2" ry="2">
         <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.83;0.95;1" dur="5.3999999999999995s" repeatCount="indefinite"/>
     </rect>
     
-    <rect x="742" y="28" width="12" height="12" class="block-fill-3" rx="2" ry="2">
+    <rect x="742" y="42" width="12" height="12" class="block-fill-3" rx="2" ry="2">
         <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.89;0.95;1" dur="5.3999999999999995s" repeatCount="indefinite"/>
     </rect>
     
-    <rect x="742" y="42" width="12" height="12" class="block-fill-4" rx="2" ry="2">
+    <rect x="742" y="56" width="12" height="12" class="block-fill-4" rx="2" ry="2">
         <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.94;0.95;1" dur="5.3999999999999995s" repeatCount="indefinite"/>
     </rect>
     
@@ -462,7 +462,7 @@
         <!-- Builder Character -->
         <rect x="0" y="0" class="builder" rx="2" ry="2">
             <animate attributeName="x" values="70;70;70;70;168;182;182;210;280;280;308;378;490;700;742;742;742;742;70" dur="5.3999999999999995s" repeatCount="indefinite" calcMode="discrete"/>
-            <animate attributeName="y" values="0;14;70;84;56;56;84;0;14;70;56;70;28;42;0;14;28;42;0" dur="5.3999999999999995s" repeatCount="indefinite" calcMode="discrete"/>
+            <animate attributeName="y" values="0;14;70;84;56;56;84;0;14;70;56;70;28;42;14;28;42;56;0" dur="5.3999999999999995s" repeatCount="indefinite" calcMode="discrete"/>
         </rect>
     </g>
 </svg>
